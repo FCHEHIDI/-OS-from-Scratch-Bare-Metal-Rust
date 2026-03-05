@@ -1,4 +1,5 @@
 # OS from Scratch — Bare-Metal Rust
+![-OS-from-Scratch-Bare-Metal-Rust](sagessedetessels.png)
 
 Collection de projets pour construire un système d'exploitation minimaliste en Rust `no_std`,
 progressivement, depuis la gestion mémoire jusqu'à un noyau multi-processus sécurisé.
